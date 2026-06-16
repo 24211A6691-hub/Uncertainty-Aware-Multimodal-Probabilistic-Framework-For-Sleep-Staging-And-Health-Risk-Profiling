@@ -1,0 +1,2 @@
+# Uncertainty-Aware-Multimodal-Probabilistic-Framework-For-Sleep-Staging-And-Health-Risk-Profiling
+This project presents an Uncertainty-Aware Multimodal Probabilistic Framework for automated sleep staging and sleep-based health risk profiling. The framework combines Electroencephalogram (EEG) and Respiratory Signals in a shared probabilistic latent space to improve sleep stage classification while providing confidence-aware predictions.  
