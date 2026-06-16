@@ -239,26 +239,3 @@ python training/evaluate.py
 
 ---
 
-## Author
-
-### Akhilesh Manubolu
-
-Researcher | AI & Healthcare Analytics
-
----
-
-## Citation
-
-```bibtex
-@article{manubolu2025sleepframework,
-  title={Uncertainty-Aware Multimodal Probabilistic Framework for Sleep Staging and Health Risk Profiling},
-  author={Manubolu, Akhilesh},
-  year={2025}
-}
-```
-
----
-
-## License
-
-This project is released under the MIT License.
